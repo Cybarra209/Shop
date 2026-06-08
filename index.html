@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loadingScreen" class="screen active">
+    <div class="loader-card">
+      <h1>Shopping Simulator</h1>
+      <p>Loading the mall...</p>
+      <div class="loading-bar"><span></span></div>
+    </div>
+  </div>
+
+  <main id="gameScreen" class="screen">
+    <header class="topbar">
+      <div>
+        <h1>Shopping Simulator</h1>
+        <p>Buy smart, complete missions, and stay under budget.</p>
+      </div>
+      <div class="stats">
+        <div><span>Budget</span><strong id="money">$150</strong></div>
+        <div><span>Cart</span><strong id="cartCount">0</strong></div>
+        <div><span>Level</span><strong id="level">1</strong></div>
+      </div>
+    </header>
+
+    <section class="mission-card">
+      <h2 id="missionTitle">Mission 1: Back-to-School Run</h2>
+      <p id="missionText">Buy at least 3 useful items and keep $30 or more.</p>
+      <div class="progress-wrap">
+        <div id="progressBar"></div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button class="filter active" data-category="all">All</button>
+      <button class="filter" data-category="food">Food</button>
+      <button class="filter" data-category="tech">Tech</button>
+      <button class="filter" data-category="clothes">Clothes</button>
+      <button class="filter" data-category="home">Home</button>
+    </section>
+
+    <section class="layout">
+      <div>
+        <h2>Store Items</h2>
+        <div id="products" class="products"></div>
+      </div>
+
+      <aside class="cart-panel">
+        <h2>Your Cart</h2>
+        <div id="cartItems" class="cart-items empty">Your cart is empty.</div>
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button id="checkoutBtn" class="checkout">Checkout</button>
+        <button id="restartBtn" class="restart">Restart Game</button>
+      </aside>
+    </section>
+  </main>
+
+  <div id="resultScreen" class="screen">
+    <div class="result-card">
+      <h1 id="resultTitle">Checkout Complete!</h1>
+      <p id="resultMessage"></p>
+      <div id="receipt" class="receipt"></div>
+      <button id="nextLevelBtn" class="checkout">Next Level</button>
+      <button id="playAgainBtn" class="restart">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
